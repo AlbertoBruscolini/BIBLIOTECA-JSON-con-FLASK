@@ -1,24 +1,24 @@
-# ✅ Spiegazione del progetto TPSIT
+#  Spiegazione del progetto TPSIT
 
 ---
 
-## 📁 Struttura gerarchica dei file
+##  Struttura gerarchica dei file
 
 TPSIT/
-- `app.py` 🔧
-- `books.json` 🗄️
-- `README.md` 📘
-- `requirements.txt` 📦
+- `app.py` 
+- `books.json` 
+- `README.md` 
+- `requirements.txt` 
 - `static/`
-  - `script.js` 🟦
-  - `style.css` 🎨
+  - `script.js` 
+  - `style.css` 
 - `templates/`
-  - `add_book.html` 📝
-  - `library.html` 📚
+  - `add_book.html` 
+  - `library.html` 
 
 ---
 
-## 🔍 Descrizione dei file e delle funzioni principali
+##  Descrizione dei file e delle funzioni principali
 
 ### `app.py` (server Flask)
 - **Scopo**: gestione delle rotte, lettura/scrittura dei dati (`books.json`) e rendering dei template.
@@ -96,7 +96,7 @@ TPSIT/
 
 ---
 
-## 🧾 Come funzionano le form (lato client e server)
+##  Come funzionano le form (lato client e server)
 
 - Lato client:
   - HTML definisce `name` e `id` per ogni input; `script.js` usa `document.getElementById(...).value` per leggere i valori e validare.
@@ -109,7 +109,7 @@ TPSIT/
 
 ---
 
-## ✅ Consigli rapidi per miglioramenti
+##  Consigli rapidi per miglioramenti
 
 - Aggiungere CSRF (Flask-WTF) e validazione più rigorosa lato server.
 - Usare endpoint JSON (`/api/books`) con `fetch()` per operazioni asincrone e aggiornamento dinamico della UI.
@@ -119,7 +119,7 @@ TPSIT/
 ---
 
 Se vuoi, posso:
-1. Aggiungere una sezione di esempi di request `fetch()` e di endpoint API. 💡
-2. Implementare CSRF + validazione usando Flask-WTF. 🔧
+1. Aggiungere una sezione di esempi di request `fetch()` e di endpoint API. 
+2. Implementare CSRF + validazione usando Flask-WTF. 
 
-Dimmi quale preferisci e la aggiungo al file o la implemento direttamente. 👨‍💻
+Dimmi quale preferisci e la aggiungo al file o la implemento direttamente. 
