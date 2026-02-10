@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Aggiungi Libro</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>Aggiungi un nuovo libro</h1>
+      <form id="bookForm" action="/add" method="post">
+        <label>Titolo
+          <input type="text" name="title" id="title" required>
+        </label>
+        <label>Autore
+          <input type="text" name="author" id="author" required>
+        </label>
+        <label>Anno
+          <input type="number" name="year" id="year" min="0">
+        </label>
+        <label>ISBN
+          <input type="text" name="isbn" id="isbn">
+        </label>
+        <label>Genere
+          <input type="text" name="genre" id="genre">
+        </label>
+        <label>Descrizione
+          <textarea name="description" id="description"></textarea>
+        </label>
+        <div class="actions">
+          <button type="submit">Aggiungi</button>
+          <a class="btn-link" href="/library">Vai alla biblioteca</a>
+        </div>
+      </form>
+    </div>
+    <script src="/static/script.js"></script>
+  </body>
+</html>

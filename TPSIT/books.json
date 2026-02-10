@@ -1,0 +1,18 @@
+[
+  {
+    "title": "ciao",
+    "author": "1",
+    "year": "2026",
+    "isbn": "11123",
+    "genre": "giallo",
+    "description": "no"
+  },
+  {
+    "title": "eldar",
+    "author": "eder",
+    "year": "1945",
+    "isbn": "1945",
+    "genre": "eniger",
+    "description": "eder"
+  }
+]

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Biblioteca</title>
+    <link rel="stylesheet" href="/static/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>Biblioteca</h1>
+      {% if books and books|length > 0 %}
+      <table>
+        <thead>
+          <tr>
+            <th>Titolo</th>
+            <th>Autore</th>
+            <th>Anno</th>
+            <th>ISBN</th>
+            <th>Genere</th>
+            <th>Descrizione</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for b in books %}
+          <tr>
+            <td>{{ b.title }}</td>
+            <td>{{ b.author }}</td>
+            <td>{{ b.year }}</td>
+            <td>{{ b.isbn }}</td>
+            <td>{{ b.genre }}</td>
+            <td>{{ b.description }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% else %}
+      <p>La biblioteca è vuota. <a href="/add">Aggiungi un libro</a></p>
+      {% endif %}
+      <div class="actions">
+        <a class="btn-link" href="/add">Inserisci un altro libro</a>
+      </div>
+    </div>
+  </body>
+</html>
